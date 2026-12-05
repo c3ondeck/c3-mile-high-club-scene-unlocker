@@ -6,3 +6,5 @@ USE: on the ground (not in flight) press F2 or Insert, or click the C3 tab at th
      "Mark all unlocked in save" also fills the gallery/achievement counters.
 UNINSTALL: Uninstall.bat (or Steam > Verify integrity of game files).
 Steam updates / verify undo the mod: run Install.bat again.
+
+Support me on Ko-fi: https://ko-fi.com/c3ondeck

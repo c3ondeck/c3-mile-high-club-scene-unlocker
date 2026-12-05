@@ -1,5 +1,7 @@
 # C3 Mile High Club
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/c3ondeck)
+
 A Scene Unlocker for Mile High Club https://store.steampowered.com/app/5343650/Mile_High_Club/ 
 It plays any of the game's scenes directly in the game's own scene player, whether or not you've unlocked them.
 
@@ -35,3 +37,7 @@ Unofficial fan project, not affiliated with the game's developers. You need your
 
 ## License
 MIT (this repository's code only; the game belongs to its owners)
+
+## Support
+
+If you like this mod, you can buy me a coffee on Ko-fi: https://ko-fi.com/c3ondeck
